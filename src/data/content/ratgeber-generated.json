@@ -2147,5 +2147,37 @@
     "relatedRechner": "kreditrechner",
     "publishDate": "2026-11-27",
     "topicId": "kredit-ohne-schufa"
+  },
+  {
+    "slug": "rueckkehr-pkv-gkv-2026",
+    "title": "Von PKV zurück in GKV: Optionen in 2026",
+    "metaTitle": "Zurück in die GKV: Möglichkeiten 2026",
+    "metaDescription": "Erfahren Sie, wie der Wechsel zurück in die GKV 2026 funktioniert. Pflichtversicherungsgrenze und Wechseloptionen abklären.",
+    "intro": "Der Wechsel von der privaten Krankenversicherung (PKV) zurück in die gesetzliche Krankenversicherung (GKV) kann aufgrund gesetzlicher Vorgaben herausfordernd sein. Im Jahr 2026 gibt es einige Möglichkeiten, die Rückkehr zu ermöglichen, insbesondere wenn das Einkommen unter der Pflichtversicherungsgrenze von 77.400 € bleibt. Diese Optionen richten sich primär an Personen unter 55 Jahren.",
+    "sections": [
+      {
+        "title": "Pflichtversicherungsgrenze in 2026",
+        "content": "Für das Jahr 2026 liegt die Jahresarbeitsentgeltgrenze, auch als Pflichtversicherungsgrenze bekannt, bei 77.400 €. Verdient ein Arbeitnehmer weniger als diesen Betrag, wird die Mitgliedschaft in der gesetzlichen Krankenversicherung zur Pflicht. Der Wechsel von der PKV in die GKV kann somit erfolgen. Wichtig ist, dass dabei regelmäßig das Einkommen geprüft wird. Das bedeutet, dass ein kurzfristiges Absenken des Gehalts kaum zum Erfolg führen wird, da der Arbeitgeber sicherstellen muss, dass das Gesamteinkommen über das gesamte Jahr betrachtet wird. Engagieren Sie bei Unsicherheiten einen Berater, um den rechtlichen Rahmen abzustecken."
+      },
+      {
+        "title": "Rückkehr für unter 55-Jährige",
+        "content": "Personen, die das 55. Lebensjahr noch nicht überschritten haben, haben erweiterte Optionen, um zurück in die GKV zu wechseln. So kann etwa eine Beschäftigung im Ausland oder eine Unterbrechung der Erwerbstätigkeit durch Arbeitslosigkeit eine Rückkehr ermöglichen. Besondere Situationen, wie das Absolvieren einer beruflichen Umorientierung oder die Rückkehr in eine Angestelltentätigkeit nach der Selbstständigkeit, können ebenfalls den Weg zurück ebnen. Vor jeglichen Schritten ist eine genaue Abwägung im Hinblick auf die Lebensplanung ratsam."
+      },
+      {
+        "title": "Teilzeitarbeit und Familienversicherung",
+        "content": "Eine Möglichkeit, wieder in die gesetzliche Krankenversicherung zu gelangen, besteht darin, die Arbeitszeit auf Teilzeit zu reduzieren und so unter die in 2026 festgelegte Versicherungspflichtgrenze von 77.400 € zu fallen. Alternativ könnte eine freiwillige Versicherung über die Familienversicherung infrage kommen, sollte der Ehepartner gesetzlich versichert und das Gesamteinkommen gering genug sein. Regelungen zur Familienversicherung können komplex sein und erfordern eine genaue Betrachtung der individuellen Situation."
+      },
+      {
+        "title": "Arbeitslosengeld und der Wechsel in die GKV",
+        "content": "Der Bezug von Arbeitslosengeld kann ebenfalls eine Rückkehr in die GKV ermöglichen. Während des Bezugs von Arbeitslosengeld I erfolgt die Versicherung in der Regel gesetzlich. Dies bietet eine Möglichkeit, die private Versicherung hinter sich zu lassen. Beachten Sie jedoch, dass dieser Wechsel nicht als dauerhafte Lösung geplant werden sollte, sondern eher als Brücke, um durch reguläre Beschäftigung in der GKV verbleiben zu können. Auch hier ist es klug, Unterstützung durch einen Experten heranzuziehen."
+      },
+      {
+        "title": "Was nicht funktioniert",
+        "content": "Es ist zu beachten, dass nicht alle vermeintlichen Tricks zum Wechsel in die GKV tatsächlich erfolgversprechend sind. Beispielsweise führt ein kurzzeitiges Herabsetzen des Einkommens unter die Versicherungspflichtgrenze oft nicht zum Ziel, wenn dies nicht über einen längeren Zeitraum auf natürliche Weise erfolgt. Arbeitgeber sind angehalten, das Einkommen über das gesamte Jahr hinweg zu überwachen. Es empfiehlt sich, legale und nachhaltige Möglichkeiten zur Rückkehr in die GKV anzugehen und dabei seriöse Beratung einzuholen."
+      }
+    ],
+    "relatedRechner": "pkv-rechner",
+    "publishDate": "2026-11-30",
+    "topicId": "pkv-gkv-wechsel-rueckweg"
   }
 ]
