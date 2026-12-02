@@ -2179,5 +2179,37 @@
     "relatedRechner": "pkv-rechner",
     "publishDate": "2026-11-30",
     "topicId": "pkv-gkv-wechsel-rueckweg"
+  },
+  {
+    "slug": "jahresendsprint-steuern-checkliste",
+    "title": "Steuerlicher Jahresendsprint: 10 Tipps vor Silvester",
+    "metaTitle": "Steuerlicher Jahresendsprint: Tipps vor Silvester",
+    "metaDescription": "Nutzen Sie den Jahresendsprint, um Ihre Steuerlast zu optimieren. Erfahren Sie, welche Maßnahmen Sie vor Silvester ergreifen sollten.",
+    "intro": "Das Jahresende naht und damit die letzte Chance, Ihre Steuerlast für 2026 zu optimieren. Einige gezielte Maßnahmen können helfen, im kommenden Jahr Steuern zu sparen. Dieser Artikel zeigt, worauf Sie achten sollten, um die maximale steuerliche Wirkung zu erzielen.",
+    "sections": [
+      {
+        "title": "Werbungskosten geschickt planen",
+        "content": "Werbungskosten wirken sich direkt auf die Höhe des zu versteuernden Einkommens aus. Prüfen Sie, ob Sie notwendige Anschaffungen, wie z.B. ein neues Arbeitszimmer, noch in diesem Jahr vornehmen können. Der gesetzliche Pauschbetrag für Werbungskosten liegt bei 1.230 € laut §9a EStG. Alle Beträge darüber hinaus können individuell geltend gemacht werden. Reichen Sie Nachweise und Belege für Ihre Aufwendungen ein, um den maximalen Steuervorteil zu erhalten."
+      },
+      {
+        "title": "Spenden vor Jahresende tätigen",
+        "content": "Spenden an gemeinnützige Organisationen sind bis zu 20 % des Gesamtbetrags Ihrer Einkünfte absetzbar. Um noch für das Steuerjahr 2026 berücksichtigt zu werden, müssen Sie Spendenbescheinigungen vorlegen. Überprüfen Sie, ob Sie in diesem Jahr bereits gespendet haben und nutzen Sie Spielraum für zusätzliche Spenden. Dies kann nicht nur Ihre Steuerlast mindern, sondern auch Gutes bewirken."
+      },
+      {
+        "title": "Handwerkerrechnungen nutzen",
+        "content": "Dienstleistungen durch Handwerker können mit 20 % der Lohnkosten, maximal bis zu 1.200 € jährlich, steuermindernd angesetzt werden. Wenn Sie geplante Arbeiten in Ihrem Zuhause durchführen lassen möchten, ist jetzt der richtige Zeitpunkt, diese noch vor dem Jahresende zu beauftragen. Wichtig hierbei: Reichen Sie eine detaillierte Rechnung ein und begleichen Sie diese per Überweisung, denn Barzahlungen erkennt das Finanzamt nicht an."
+      },
+      {
+        "title": "Strategische Einzahlung in die Rürup-Rente",
+        "content": "Einzahlungen in die Rürup-Rente können als Sonderausgaben steuerlich geltend gemacht werden. Für 2026 sind diese bis zu 100 % abzugsfähig, bis zu einem Höchstbetrag von 27.622 € bei Alleinstehenden bzw. 55.244 € bei Verheirateten. Berechnen Sie, wie viel Sie bis Jahresende einzahlen können, um Ihre Steuerbasis effektiv zu senken. Eine Beratung kann hierbei helfen, die optimale Beitragshöhe festzulegen."
+      },
+      {
+        "title": "Sparerpauschbetrag effektiv ausschöpfen",
+        "content": "Der Sparerpauschbetrag erlaubt Ihnen, Kapitalerträge bis zu 1.000 € (bei Alleinstehenden) bzw. 2.000 € (bei Ehepaaren) steuerfrei zu vereinnahmen. Überprüfen Sie, ob Sie diesen Freibetrag bereits vollständig genutzt haben. Erträge aus Sparanlagen und Aktiengewinne bleiben bis zu dieser Grenze steuerfrei, sofern der Freistellungsauftrag bei Ihrer Bank gestellt wurde."
+      }
+    ],
+    "relatedRechner": "einkommensteuer-rechner",
+    "publishDate": "2026-12-02",
+    "topicId": "steuer-last-minute-dezember"
   }
 ]
