@@ -2243,5 +2243,37 @@
     "relatedRechner": "baukosten-rechner",
     "publishDate": "2026-12-07",
     "topicId": "immobilienkauf-eigenkapital"
+  },
+  {
+    "slug": "bu-rente-hoehe-absicherung-berechnen",
+    "title": "Wie hoch muss die BU-Rente 2026 sein?",
+    "metaTitle": "BU-Rente 2026 optimal absichern",
+    "metaDescription": "Erfahren Sie, welche Höhe der BU-Rente angemessen ist und worauf Sie achten sollten. Nutzen Sie unser praktisches Rechentool.",
+    "intro": "Die Berufsunfähigkeitsversicherung (BU) ist ein essenzieller Bestandteil der finanziellen Absicherung. Um Ihren Lebensstandard im Ernstfall zu erhalten, ist eine optimale Höhe der BU-Rente entscheidend. Wie viel Sie absichern sollten, erfahren Sie hier.",
+    "sections": [
+      {
+        "title": "Warum ist eine ausreichende BU-Rente wichtig?",
+        "content": "Die Absicherung Ihrer Arbeitskraft durch eine Berufsunfähigkeitsversicherung schützt Sie vor den finanziellen Risiken durch einen unerwarteten Arbeitsausfall. Laut Faustregel sollte die BU-Rente etwa 75–80 % Ihres letzten Netto-Einkommens betragen. So vermeiden Sie, dass Ihre Lebensqualität durch eine Berufsunfähigkeit deutlich sinkt. Wenn Ihr monatliches Netto-Einkommen beispielsweise 2.500 € beträgt, sollten Sie eine BU-Rente zwischen 1.875 € und 2.000 € anstreben."
+      },
+      {
+        "title": "Berücksichtigung der Inflationsdynamik",
+        "content": "Die Kaufkraft einer BU-Rente kann durch Inflation über die Jahre erheblich sinken. <strong>Eine Dynamikoption</strong> in Ihrer Versicherung bietet hier Schutz. Diese sorgt dafür, dass Ihre Rentenzahlungen regelmäßig angepasst werden. Ein Beispiel: Bei einer Inflationsrate von 2 % jährlich, wäre ohne Dynamik eine anfänglich ausreichende Rente von 2.000 € in 20 Jahren nur noch etwa 1.350 € wert. Achten Sie darauf, dass Ihr Versicherungsvertrag eine solche Dynamik vorsieht."
+      },
+      {
+        "title": "Endalter 65 oder 67?",
+        "content": "Traditionell enden viele BU-Verträge am 65. Lebensjahr, jedoch steigt das reguläre Renteneintrittsalter kontinuierlich. Um Versorgungslücken zu vermeiden, sollte das Endalter des BU-Vertrags das 67. Lebensjahr berücksichtigen. Angesichts der steigenden Lebenserwartung ist so sichergestellt, dass Sie auch bei Änderungen in der gesetzlichen Rentenversicherung abgedeckt sind."
+      },
+      {
+        "title": "Verzicht auf abstrakte Verweisung",
+        "content": "Ein wichtiger Vertragsbestandteil ist der Verzicht auf abstrakte Verweisung. Diese Klausel ist vorteilhaft, da sie verhindert, dass Ihnen die Versicherungsleistung verweigert wird, wenn Sie potenziell einen anderen, gleichwertigen Beruf ausüben könnten. Diese Regelung sorgt für zusätzliche Sicherheit, sollte Ihr spezifischer Beruf nicht mehr ausgeübt werden können."
+      },
+      {
+        "title": "Konkrete Beiträge zur BU-Versicherung",
+        "content": "Die Kosten für eine BU-Versicherung variieren stark nach Alter, Beruf und Gesundheitszustand. Beispielsweise kann eine 30-jährige Büroangestellte mit einem monatlichen Nettogehalt von 2.500 € und einer gewünschten BU-Rente von 1.875 € mit einem monatlichen Beitrag von etwa 80 € rechnen. Je nach Anbieter und individuellen Faktoren können die Beiträge jedoch stark schwanken. Eine persönliche Beratung ist daher unerlässlich, um das beste Angebot zu finden."
+      }
+    ],
+    "relatedRechner": "bu-rechner",
+    "publishDate": "2026-12-14",
+    "topicId": "bu-absicherungshoehe"
   }
 ]
